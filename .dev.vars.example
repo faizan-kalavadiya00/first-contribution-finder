@@ -1,0 +1,8 @@
+# Copy this file to .dev.vars for local Cloudflare Pages Functions development.
+# NEVER commit .dev.vars to Git.
+
+# Required to unlock the /admin page and protect /api/admin/* endpoints
+ADMIN_KEY=replace-with-a-strong-local-admin-secret
+
+# Optional: free GitHub personal access token (increases GitHub API rate limits)
+# GITHUB_TOKEN=ghp_your_optional_token_here

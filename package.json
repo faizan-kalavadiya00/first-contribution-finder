@@ -1,0 +1,31 @@
+{
+  "name": "first-contribution-finder",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:pages": "npx wrangler pages dev dist --local",
+    "dev:full": "npm run build && npx wrangler pages dev dist --local",
+    "build": "tsc -b && vite build",
+    "typecheck": "tsc -b --noEmit",
+    "preview": "vite preview",
+    "db:migrate:local": "npx wrangler d1 migrations apply first_contribution_finder_db --local",
+    "db:migrate:remote": "npx wrangler d1 migrations apply first_contribution_finder_db --remote"
+  },
+  "dependencies": {
+    "lucide-react": "^0.562.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.1.5"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20260109.0",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.3",
+    "vite": "^6.0.11",
+    "wrangler": "^4.0.0"
+  }
+}

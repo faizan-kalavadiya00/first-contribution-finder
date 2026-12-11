@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Cloudflare local secrets and D1 local state
+.dev.vars
+.env
+.env.local
+.wrangler/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log
