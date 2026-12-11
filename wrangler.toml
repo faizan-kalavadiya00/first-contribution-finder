@@ -5,5 +5,5 @@ pages_build_output_dir = "./dist"
 [[d1_databases]]
 binding = "DB"
 database_name = "first_contribution_finder_db"
-database_id = "00000000-0000-0000-0000-000000000000"
+database_id = "e192b83a-e951-41a5-94c2-9f2a997c32d0"
 migrations_dir = "migrations"
